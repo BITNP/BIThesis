@@ -15,6 +15,7 @@ latexmk
 # collection-langchinese
 ctex
 zhlineskip
+fandol # indirect，只有 2026 需要，详见 https://github.com/CTeX-org/ctex-kit/issues/1129
 
 # collection-bibtexextra
 biber
