@@ -144,7 +144,7 @@ class TestCase:
                     hook(self)
                 except CalledProcessError as error:
                     log(f"❌{self.icon} failed to run a post hook: {hook}")
-                    return error
+                    return error  # ruff: ignore[B012] This return is intentional.
 
         log(f"✅{self.icon} 可正常编译 {self.name}：⌛ {duration:.1f} 秒。")
 
