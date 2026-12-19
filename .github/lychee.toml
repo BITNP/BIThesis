@@ -10,6 +10,7 @@ exclude = [
   '^https://www\.tablesgenerator\.com',
   'file://.*/bithesis\.pdf$', # Generated
   '^https://github\.com/BITNP/BIThesis/projects', # 400 Bad Request
+  '^https://deepwiki\.com', # 429 Too Many Requests
 ]
 
 exclude_path = [
