@@ -10,8 +10,10 @@ exclude = [
   '^https://www\.tablesgenerator\.com',
   'file://.*/bithesis\.pdf$', # Generated
   '^https://github\.com/BITNP/BIThesis/projects', # 400 Bad Request
+  '^https://deepwiki\.com', # 429 Too Many Requests
 ]
 
 exclude_path = [
   'CHANGELOG.md', # Generated
+  'assets/bit_notice.md', # 学校视觉形象识别系统无法访问了；已于2026-12-07反馈给网信中心，等待回复
 ]
